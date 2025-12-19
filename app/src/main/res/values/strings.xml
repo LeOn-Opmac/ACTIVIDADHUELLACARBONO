@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">huellacarbono</string>
+    <string-array name="tipos_actividad">
+        <item>Transporte</item>
+        <item>Energía</item>
+        <item>Alimentación</item>
+    </string-array>
+</resources>

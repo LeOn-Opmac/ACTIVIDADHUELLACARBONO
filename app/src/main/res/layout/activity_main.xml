@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Registro de Actividad"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <Spinner
+        android:id="@+id/sp_tipo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@array/tipos_actividad" />
+
+    <EditText
+        android:id="@+id/et_cantidad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cantidad (km, kWh, comidas)"
+        android:inputType="numberDecimal" />
+
+    <EditText
+        android:id="@+id/et_fecha"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Fecha (yyyy-MM-dd)"
+        android:inputType="date" />
+
+    <!-- Botón Registrar - Verde (acción principal) -->
+    <Button
+        android:id="@+id/btn_registrar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registrar Actividad"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#4CAF50"
+        android:layout_marginTop="24dp"
+        android:padding="16dp" />
+
+    <!-- Botón Ver Listado - Azul -->
+    <Button
+        android:id="@+id/btn_listado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ver Listado de Actividades"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2196F3"
+        android:layout_marginTop="16dp"
+        android:padding="14dp" />
+
+    <!-- Botón Ver Resumen - Morado -->
+    <Button
+        android:id="@+id/btn_resumen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ver Resumen Diario y Semanal"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#9C27B0"
+        android:layout_marginTop="16dp"
+        android:padding="14dp" />
+</LinearLayout>
